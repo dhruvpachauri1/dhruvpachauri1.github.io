@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dhruv Pachauri // 2032 AI &amp; Systems Architect</title>
+  <title>Dhruv Pachauri // CoreBuilds &amp; Tech Solutions</title>
 
   <!-- Font Awesome & Futuristic Typography -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
@@ -115,13 +115,13 @@
 
     .logo {
       font-family: 'Syne', sans-serif;
-      font-size: 1.15rem;
+      font-size: 1.12rem;
       font-weight: 800;
       color: var(--text);
       text-decoration: none;
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
     }
     .logo span {
       background: linear-gradient(135deg, var(--cyan), var(--pink));
@@ -239,7 +239,16 @@
       font-weight: 800;
       line-height: 1.02;
       letter-spacing: -0.03em;
+      margin-bottom: 10px;
+    }
+
+    .brand-title {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(22px, 3.6vw, 36px);
+      font-weight: 700;
+      color: var(--cyan);
       margin-bottom: 14px;
+      letter-spacing: -0.01em;
     }
 
     .gradient-text {
@@ -249,14 +258,27 @@
     }
 
     .hero-sub {
-      font-size: clamp(20px, 3.2vw, 32px);
-      font-weight: 600;
+      font-size: clamp(17px, 2.5vw, 24px);
+      font-weight: 500;
       color: var(--text-muted);
-      margin-bottom: 20px;
+      margin-bottom: 18px;
+    }
+
+    .typing-hud {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.88rem;
+      color: var(--cyan);
+      background: rgba(0, 245, 212, 0.06);
+      border: 1px solid var(--border);
+      padding: 8px 16px;
+      border-radius: 10px;
+      width: fit-content;
+      margin-bottom: 22px;
+      min-height: 38px;
     }
 
     .hero-desc {
-      max-width: 640px;
+      max-width: 650px;
       font-size: 1.06rem;
       color: var(--text-muted);
       margin-bottom: 34px;
@@ -269,10 +291,10 @@
     }
 
     .btn {
-      padding: 13px 26px;
+      padding: 13px 24px;
       border-radius: 999px;
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.86rem;
+      font-size: 0.84rem;
       font-weight: 600;
       text-decoration: none;
       cursor: pointer;
@@ -379,7 +401,7 @@
     .terminal-box {
       display: flex;
       flex-direction: column;
-      height: 440px;
+      height: 510px;
       padding: 0;
     }
     .terminal-bar {
@@ -468,18 +490,33 @@
       border-color: var(--cyan);
     }
 
-    /* Free Live Video/Audio Call & Direct Channels */
+    /* Free Live Video/Audio Call & Google Calendar Notification Panel */
     .call-panel {
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      height: 440px;
+      min-height: 510px;
       background: linear-gradient(155deg, rgba(155, 93, 229, 0.14), rgba(0, 245, 212, 0.08));
     }
+
+    .meeting-notice {
+      background: rgba(0, 245, 212, 0.08);
+      border-left: 3px solid var(--cyan);
+      border-radius: 10px;
+      padding: 11px 14px;
+      font-size: 0.83rem;
+      color: #e2e8f0;
+      margin: 10px 0 12px;
+      line-height: 1.45;
+    }
+    .meeting-notice strong {
+      color: var(--cyan);
+    }
+
     .room-input-group {
       display: flex;
       gap: 8px;
-      margin: 12px 0;
+      margin: 10px 0;
     }
     .room-input-group input {
       flex: 1;
@@ -489,26 +526,26 @@
       padding: 10px 14px;
       color: var(--text);
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.82rem;
+      font-size: 0.8rem;
     }
     .channel-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 9px;
-      margin-top: 10px;
+      gap: 8px;
+      margin-top: 12px;
     }
     .channel-link {
       display: flex;
       align-items: center;
-      gap: 9px;
-      padding: 10px 12px;
+      gap: 8px;
+      padding: 9px 11px;
       border-radius: 12px;
       background: rgba(255, 255, 255, 0.04);
       border: 1px solid var(--border);
       color: var(--text);
       text-decoration: none;
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       transition: 0.25s;
     }
     .channel-link:hover {
@@ -638,7 +675,7 @@
     @media (max-width: 900px) {
       .col-4, .col-5, .col-6, .col-7, .col-8 { grid-column: span 12; }
       .nav-links { display: none; }
-      .terminal-box, .call-panel { height: auto; min-height: 380px; }
+      .terminal-box, .call-panel { height: auto; min-height: 400px; }
     }
   </style>
 </head>
@@ -650,7 +687,7 @@
 
   <!-- Floating HUD Navigation -->
   <nav>
-    <a href="#hero" class="logo">DHRUV<span>.2032</span></a>
+    <a href="#hero" class="logo">COREBUILDS<span>//DP</span></a>
     <div class="nav-links">
       <a href="#services">01.Services</a>
       <a href="#comms">02.Live_Comms</a>
@@ -668,18 +705,23 @@
     <section id="hero">
       <div class="hud-tag">
         <span class="pulse-dot"></span>
-        <span>SYSTEM ONLINE // FUTURE ENGINEER ARCHITECTURE 2032</span>
+        <span>SYSTEM ONLINE // COREBUILDS &amp; TECH SOLUTIONS</span>
       </div>
       <h1 class="hero-name"><span class="gradient-text">Dhruv Pachauri</span></h1>
+      <div class="brand-title">CoreBuilds &amp; Tech Solutions</div>
       <h2 class="hero-sub">AI Systems Architect &bull; Autonomous Workflows &bull; Next-Gen Web</h2>
+      <div class="typing-hud">&gt; <span id="typed-status">Initializing CoreBuilds Systems...</span></div>
       <p class="hero-desc">
-        B.Tech CSE (AI &amp; ML) engineer building intelligent RAG pipelines, autonomous agent tools, and interactive web applications. Connect with me directly on LinkedIn, GitHub, Discord, Email, or Instagram, or launch a free live call room below.
+        B.Tech CSE (AI &amp; ML) engineer building intelligent RAG pipelines, autonomous agent tools, and interactive web applications. Connect with me directly on LinkedIn, GitHub, Discord, Email, or Instagram, or schedule a call synced with my Google Calendar below.
       </p>
       <div class="btn-group">
         <a href="https://www.linkedin.com/in/dhruv-pachauri-3788a637a" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
           <i class="fa-brands fa-linkedin"></i> Connect on LinkedIn
         </a>
-        <a href="#comms" class="btn btn-secondary"><i class="fa-solid fa-headset"></i> Live Chat &amp; Free Call</a>
+        <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Meeting+with+Dhruv+Pachauri+(CoreBuilds)&details=Video+Call+Room:+https://meet.jit.si/CoreBuilds-DhruvPachauri&add=dhruvpachauri321@gmail.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+          <i class="fa-regular fa-calendar-check"></i> Schedule via Google Calendar
+        </a>
+        <a href="#comms" class="btn btn-secondary"><i class="fa-solid fa-headset"></i> Live Chat &amp; Video Room</a>
         <a href="#arcade" class="btn btn-secondary"><i class="fa-solid fa-gamepad"></i> Play Mini-Games</a>
       </div>
     </section>
@@ -688,7 +730,7 @@
     <section id="services">
       <div class="section-header">
         <span class="section-badge">01</span>
-        <h2 class="section-title">Engineering Services &amp; Solutions</h2>
+        <h2 class="section-title">CoreBuilds Engineering &amp; Solutions</h2>
       </div>
       <div class="bento-grid">
         <div class="bento-card col-4">
@@ -729,20 +771,20 @@
             <span class="chip">Automation</span>
             <span class="chip">PostgreSQL</span>
             <span class="chip">MongoDB</span>
-            <span class="chip">Analytics</span>
+            <span class="chip">Prompt Eng</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 02. Free Live Chatting & Instant Calling Hub -->
+    <!-- 02. Live Comms, AI Concierge & Google Calendar + Video Call -->
     <section id="comms">
       <div class="section-header">
         <span class="section-badge">02</span>
-        <h2 class="section-title">2032 Live Comms: AI Chat &amp; Free Call</h2>
+        <h2 class="section-title">Live Comms, Scheduling &amp; AI Concierge</h2>
       </div>
       <div class="bento-grid">
-        <!-- Interactive AI Concierge Chat -->
+        <!-- Interactive AI Terminal -->
         <div class="bento-card col-7 terminal-box">
           <div class="terminal-bar">
             <div class="window-dots">
@@ -750,64 +792,72 @@
               <span style="background:#ffbd2e;"></span>
               <span style="background:#27c93f;"></span>
             </div>
-            <span>DHRUV-AI // INTERACTIVE CONCIERGE</span>
-            <span style="color:var(--cyan);">ONLINE</span>
+            <span>COREBUILDS_AI_CONCIERGE // ONLINE</span>
           </div>
-
           <div class="chat-feed" id="chatFeed">
             <div class="msg msg-bot">
-              Welcome to Dhruv's 2032 Command Deck. Ask me about <strong>LinkedIn</strong>, <strong>hiring</strong>, <strong>AI/web services</strong>, or <strong>how to connect</strong>!
+              Welcome to <strong>CoreBuilds &amp; Tech Solutions</strong>! Ask me about Dhruv's AI/RAG projects, tech stack, or how to schedule a Google Calendar meeting with him.
             </div>
           </div>
-
           <div class="quick-prompts">
-            <button class="quick-btn" onclick="sendQuick('Share Dhruv\'s LinkedIn')">LinkedIn</button>
-            <button class="quick-btn" onclick="sendQuick('What services do you offer?')">Services</button>
-            <button class="quick-btn" onclick="sendQuick('Are you open for internships or freelance?')">Hiring / Internships</button>
-            <button class="quick-btn" onclick="sendQuick('What is your tech stack?')">Tech Stack</button>
+            <button class="quick-btn" onclick="sendQuick('How do I schedule a call?')">Schedule Call</button>
+            <button class="quick-btn" onclick="sendQuick('What services does CoreBuilds offer?')">Services</button>
+            <button class="quick-btn" onclick="sendQuick('Show tech stack & certifications')">Tech Stack</button>
+            <button class="quick-btn" onclick="sendQuick('How to message on Discord or LinkedIn?')">Direct Contact</button>
           </div>
-
           <div class="chat-input-row">
-            <input type="text" id="chatInput" placeholder="Ask Dhruv's AI anything..." onkeypress="if(event.key==='Enter') handleChat()" />
-            <button class="btn btn-primary" style="padding: 10px 18px;" onclick="handleChat()"><i class="fa-solid fa-paper-plane"></i></button>
+            <input type="text" id="chatInput" placeholder="Ask about CoreBuilds, AI systems, or scheduling..." onkeypress="if(event.key==='Enter') handleChat()" />
+            <button class="btn btn-primary" style="padding: 9px 18px;" onclick="handleChat()">
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
           </div>
         </div>
 
-        <!-- Free Instant WebRTC Video/Voice Room + Direct Social Channels -->
+        <!-- Free Live Video Call & Google Calendar Notification Sync -->
         <div class="bento-card col-5 call-panel">
           <div>
-            <span class="cert-badge" style="color:var(--cyan); border-color:rgba(0,245,212,0.3); background:rgba(0,245,212,0.1);">FREE &bull; NO SIGNUP REQUIRED</span>
-            <h3 style="font-family:'Syne', sans-serif; font-size:1.3rem; margin-bottom:6px;">Instant Video / Voice Call Room</h3>
-            <p style="color:var(--text-muted); font-size:0.88rem;">
-              Launch a free encrypted browser video/audio room and share the room link on LinkedIn, Discord, Email, or Instagram to talk live.
-            </p>
+            <div class="service-icon"><i class="fa-solid fa-video"></i></div>
+            <h3 class="service-title">Schedule &amp; Instant Video Room</h3>
+
+            <!-- Notice Banner Above Video Call -->
+            <div class="meeting-notice">
+              <strong><i class="fa-solid fa-bell"></i> Arrange a Meeting First:</strong> Live video rooms do not ring automatically. Send me a message on <strong>Discord</strong>, <strong>LinkedIn</strong>, or <strong>Email</strong>, or book via <strong>Google Calendar</strong> below so I get notified on <code>dhruvpachauri321@gmail.com</code>.
+            </div>
+
+            <!-- Google Calendar Direct Notification Trigger -->
+            <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Meeting+with+Dhruv+Pachauri+(CoreBuilds)&details=Join+Video+Room:+https://meet.jit.si/CoreBuilds-DhruvPachauri&add=dhruvpachauri321@gmail.com"
+               target="_blank" rel="noopener noreferrer"
+               class="btn btn-primary" style="width:100%; justify-content:center; margin-bottom:10px;">
+              <i class="fa-regular fa-calendar-plus"></i> Schedule via Google Calendar
+            </a>
+
             <div class="room-input-group">
-              <input type="text" id="roomNameInput" value="DhruvPachauri-Live-2032" />
-              <button class="btn btn-primary" style="padding:10px 16px; border-radius:12px;" onclick="launchCall()">
-                <i class="fa-solid fa-video"></i> Call
+              <input type="text" id="roomName" value="CoreBuilds-DhruvPachauri" aria-label="Meeting Room Name" />
+              <button class="btn btn-secondary" style="padding: 10px 14px;" onclick="launchCall()">
+                <i class="fa-solid fa-phone-volume"></i> Join
               </button>
             </div>
           </div>
 
           <div>
-            <p style="font-family:'JetBrains Mono', monospace; font-size:0.75rem; color:var(--text-muted); margin-bottom:6px;">
-              DIRECT NETWORKS:
+            <p style="font-family:'JetBrains Mono',monospace; font-size:0.74rem; color:var(--text-muted); margin-bottom:6px;">
+              INSTANT MESSAGE &amp; NOTIFICATION CHANNELS:
             </p>
             <div class="channel-grid">
-              <a href="https://www.linkedin.com/in/dhruv-pachauri-3788a637a" target="_blank" rel="noopener noreferrer" class="channel-link" style="grid-column: span 2;">
-                <i class="fa-brands fa-linkedin" style="color:#0A66C2; font-size:1.15rem;"></i> LinkedIn (Dhruv Pachauri)
+              <a href="https://www.linkedin.com/in/dhruv-pachauri-3788a637a" target="_blank" rel="noopener noreferrer" class="channel-link">
+                <i class="fa-brands fa-linkedin" style="color:var(--cyan);"></i> LinkedIn
               </a>
               <a href="https://github.com/dhruvpachauri1" target="_blank" rel="noopener noreferrer" class="channel-link">
-                <i class="fa-brands fa-github" style="color:#ffffff; font-size:1.05rem;"></i> GitHub
+                <i class="fa-brands fa-github" style="color:var(--cyan);"></i> GitHub
               </a>
               <a href="https://discord.com/users/dhruvpachauri1" target="_blank" rel="noopener noreferrer" class="channel-link">
-                <i class="fa-brands fa-discord" style="color:#5865F2; font-size:1.05rem;"></i> Discord
+                <i class="fa-brands fa-discord" style="color:var(--purple);"></i> Discord
               </a>
-              <a href="https://www.instagram.com/dhruvpachauri1" target="_blank" rel="noopener noreferrer" class="channel-link">
-                <i class="fa-brands fa-instagram" style="color:#f15bb5; font-size:1.05rem;"></i> Instagram
+              <a href="mailto:dhruvpachauri321@gmail.com?subject=CoreBuilds%20Meeting%20Request" class="channel-link">
+                <i class="fa-solid fa-envelope" style="color:var(--pink);"></i> Gmail
               </a>
-              <a href="mailto:dhruvpachauri123@gmail.com" class="channel-link">
-                <i class="fa-solid fa-envelope" style="color:#00f5d4; font-size:1.05rem;"></i> Email
+              <a href="https://instagram.com/dhruvpachauri1" target="_blank" rel="noopener noreferrer" class="channel-link" style="grid-column: span 2; justify-content: center;">
+                <i class="fa-brands fa-instagram" style="color:var(--pink);"></i> Instagram (@dhruvpachauri1)
               </a>
             </div>
           </div>
@@ -819,248 +869,220 @@
     <section id="arcade">
       <div class="section-header">
         <span class="section-badge">03</span>
-        <h2 class="section-title">Neural Arcade: Mini-Games</h2>
+        <h2 class="section-title">Interactive Neural Arcade</h2>
       </div>
       <div class="bento-grid">
-        <!-- Mini-Game 1: Cyber Node Aim Trainer -->
+        <!-- Game 1: Neural Node Catcher -->
         <div class="bento-card col-6 game-box">
-          <h3 class="service-title"><i class="fa-solid fa-crosshairs" style="color:var(--cyan);"></i> Neural Reflex Trainer</h3>
-          <p class="service-desc" style="margin-bottom:12px;">Click the glowing quantum nodes before they vanish. Test your 2032 engineer reaction speed.</p>
+          <h3 class="service-title">Neural Packet Interceptor</h3>
+          <p class="service-desc" style="margin-bottom:12px;">
+            Click the glowing cyan data packets before they expire. Test your reflex latency!
+          </p>
           <div class="game-hud">
-            <span>SCORE: <strong id="reflexScore" style="color:var(--cyan);">0</strong></span>
-            <span>TIME: <strong id="reflexTime" style="color:var(--pink);">20s</strong></span>
-            <span>BEST: <strong id="reflexBest">0</strong></span>
+            <span>SCORE: <strong id="nodeScore" style="color:var(--cyan);">0</strong></span>
+            <span>TIME: <strong id="nodeTime" style="color:var(--pink);">20s</strong></span>
+            <button class="quick-btn" onclick="startNodeGame()">START GAME</button>
           </div>
-          <canvas id="neuralCanvas"></canvas>
-          <button class="btn btn-primary" onclick="startReflexGame()"><i class="fa-solid fa-play"></i> Start Reflex Run</button>
+          <canvas id="neuralCanvas" width="460" height="230"></canvas>
         </div>
 
-        <!-- Mini-Game 2: Quantum Memory Matrix -->
+        <!-- Game 2: Quantum Memory Matrix -->
         <div class="bento-card col-6 game-box">
-          <h3 class="service-title"><i class="fa-solid fa-brain" style="color:var(--purple);"></i> Quantum Memory Matrix</h3>
-          <p class="service-desc" style="margin-bottom:12px;">Watch the neural pulse sequence and repeat the exact pattern to level up.</p>
+          <h3 class="service-title">Quantum Memory Matrix</h3>
+          <p class="service-desc" style="margin-bottom:12px;">
+            Memorize the sequence of illuminated neural tiles and repeat the pattern.
+          </p>
           <div class="game-hud">
-            <span>LEVEL: <strong id="memLevel" style="color:var(--cyan);">1</strong></span>
-            <span id="memStatus" style="color:var(--text-muted);">READY</span>
+            <span>LEVEL: <strong id="matrixLevel" style="color:var(--cyan);">1</strong></span>
+            <span id="matrixStatus" style="color:var(--text-muted);">PRESS START</span>
+            <button class="quick-btn" onclick="startMatrixGame()">START</button>
           </div>
           <div class="matrix-grid" id="matrixGrid"></div>
-          <button class="btn btn-secondary" onclick="startMemoryGame()"><i class="fa-solid fa-bolt"></i> Start Sequence</button>
         </div>
       </div>
     </section>
 
-    <!-- 04. Stack, Experience & Certifications -->
+    <!-- 04. Capabilities & Credentials -->
     <section id="stack">
       <div class="section-header">
         <span class="section-badge">04</span>
-        <h2 class="section-title">Core Stack &amp; Credentials</h2>
+        <h2 class="section-title">Technical Arsenal &amp; Credentials</h2>
       </div>
       <div class="bento-grid">
         <div class="bento-card col-6">
-          <h3 class="service-title" style="margin-bottom:20px;"><i class="fa-solid fa-code" style="color:var(--cyan);"></i> Technical Proficiency</h3>
+          <h3 class="service-title" style="margin-bottom:18px;">Core Engineering Proficiency</h3>
           <div class="skill-bar-group">
-            <div class="skill-info"><span>Python &amp; AI/ML Pipelines</span><span>92%</span></div>
+            <div class="skill-info"><span>AI / RAG / LangChain / FAISS</span><span>92%</span></div>
             <div class="skill-progress"><div class="skill-fill" style="width:92%;"></div></div>
           </div>
           <div class="skill-bar-group">
-            <div class="skill-info"><span>Prompt Engineering &amp; RAG (LangChain / FAISS)</span><span>90%</span></div>
+            <div class="skill-info"><span>Python / C / C++</span><span>90%</span></div>
             <div class="skill-progress"><div class="skill-fill" style="width:90%;"></div></div>
           </div>
           <div class="skill-bar-group">
-            <div class="skill-info"><span>HTML5 / CSS3 / JavaScript</span><span>88%</span></div>
+            <div class="skill-info"><span>HTML5 / CSS3 / JavaScript / Streamlit</span><span>88%</span></div>
             <div class="skill-progress"><div class="skill-fill" style="width:88%;"></div></div>
           </div>
           <div class="skill-bar-group">
-            <div class="skill-info"><span>C / C++ &amp; SQL / MongoDB</span><span>82%</span></div>
-            <div class="skill-progress"><div class="skill-fill" style="width:82%;"></div></div>
+            <div class="skill-info"><span>PostgreSQL / MongoDB / Data Analytics</span><span>86%</span></div>
+            <div class="skill-progress"><div class="skill-fill" style="width:86%;"></div></div>
           </div>
         </div>
 
         <div class="bento-card col-6">
-          <h3 class="service-title" style="margin-bottom:20px;"><i class="fa-solid fa-award" style="color:var(--pink);"></i> Verified Milestones</h3>
-          <div style="display:flex; flex-direction:column; gap:14px;">
-            <div>
-              <span class="cert-badge">95% Score &bull; Oracle</span>
-              <h4 style="font-size:1rem;">Oracle Data Platform 2025 Foundations Associate</h4>
-              <p style="font-size:0.84rem; color:var(--text-muted);">Certification ID: 1Z0-1195-25</p>
-            </div>
-            <div>
-              <span class="cert-badge">Open Source &bull; AI</span>
-              <h4 style="font-size:1rem;">GirlScript Summer of Code (GSSoC) Contributor</h4>
-              <p style="font-size:0.84rem; color:var(--text-muted);">Open-Source &amp; AI Agents Track</p>
-            </div>
-            <div>
-              <span class="cert-badge">Cloud &amp; Python</span>
-              <h4 style="font-size:1rem;">Google Cloud Skills Boost &amp; Saylor CS105 Python</h4>
-              <p style="font-size:0.84rem; color:var(--text-muted);">Conversational Agents, Dialogue Design &amp; Python Programming</p>
-            </div>
+          <span class="cert-badge">VERIFIED CREDENTIALS</span>
+          <h3 class="service-title">Oracle Data Platform Foundations Associate</h3>
+          <p class="service-desc">
+            Certified with a <strong>95% score</strong> in enterprise cloud data architectures, analytics pipelines, and modern database systems. Currently pursuing B.Tech CSE (AI &amp; ML) at Lovely Professional University (2025–2029).
+          </p>
+          <div class="chip-row">
+            <span class="chip">Oracle 1Z0-1195-25 (95%)</span>
+            <span class="chip">B.Tech CSE (AI/ML)</span>
+            <span class="chip">JEE Main Qualified</span>
+            <span class="chip">CoreBuilds Founder</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 05. Direct Connect Hub -->
+    <!-- 05. Direct Command Hub -->
     <section id="connect">
       <div class="section-header">
         <span class="section-badge">05</span>
-        <h2 class="section-title">Direct Connect Hub</h2>
+        <h2 class="section-title">Direct Command Hub</h2>
       </div>
-      <p style="color:var(--text-muted); max-width:650px; margin-bottom:28px;">
-        Recruiters, founders, and collaborators can reach out directly on any channel below—no forms or middlemen.
-      </p>
       <div class="connect-grid">
         <a href="https://www.linkedin.com/in/dhruv-pachauri-3788a637a" target="_blank" rel="noopener noreferrer" class="bento-card connect-card">
+          <i class="fa-brands fa-linkedin brand-ico"></i>
           <div>
-            <i class="fa-brands fa-linkedin brand-ico" style="color:#0A66C2;"></i>
             <h3 class="service-title">LinkedIn</h3>
-            <p class="service-desc">Connect professionally for internships, AI/SWE roles, and collaborations.</p>
+            <p class="service-desc" style="margin:0;">Direct professional inquiries, hiring &amp; partnerships.</p>
           </div>
-          <span style="font-family:'JetBrains Mono', monospace; font-size:0.78rem; color:var(--cyan);">in/dhruv-pachauri-3788a637a &rarr;</span>
+        </a>
+
+        <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Meeting+with+Dhruv+Pachauri+(CoreBuilds)&details=Video+Call+Room:+https://meet.jit.si/CoreBuilds-DhruvPachauri&add=dhruvpachauri321@gmail.com" target="_blank" rel="noopener noreferrer" class="bento-card connect-card">
+          <i class="fa-regular fa-calendar-check brand-ico"></i>
+          <div>
+            <h3 class="service-title">Google Calendar</h3>
+            <p class="service-desc" style="margin:0;">Book a call slot with instant Gmail &amp; Calendar alert.</p>
+          </div>
         </a>
 
         <a href="https://github.com/dhruvpachauri1" target="_blank" rel="noopener noreferrer" class="bento-card connect-card">
+          <i class="fa-brands fa-github brand-ico"></i>
           <div>
-            <i class="fa-brands fa-github brand-ico"></i>
             <h3 class="service-title">GitHub</h3>
-            <p class="service-desc">Inspect repositories, open-source PRs, and code experiments.</p>
+            <p class="service-desc" style="margin:0;">Explore repositories, RAG builds &amp; source code.</p>
           </div>
-          <span style="font-family:'JetBrains Mono', monospace; font-size:0.78rem; color:var(--cyan);">github.com/dhruvpachauri1 &rarr;</span>
         </a>
 
-        <a href="https://discord.com/users/dhruvpachauri1" target="_blank" rel="noopener noreferrer" class="bento-card connect-card">
+        <a href="mailto:dhruvpachauri321@gmail.com?subject=CoreBuilds%20Project%20Inquiry" class="bento-card connect-card">
+          <i class="fa-solid fa-envelope brand-ico"></i>
           <div>
-            <i class="fa-brands fa-discord brand-ico" style="color:#5865F2;"></i>
-            <h3 class="service-title">Discord</h3>
-            <p class="service-desc">Real-time developer chat, voice rooms, and quick project syncs.</p>
+            <h3 class="service-title">Email Direct</h3>
+            <p class="service-desc" style="margin:0;">dhruvpachauri321@gmail.com</p>
           </div>
-          <span style="font-family:'JetBrains Mono', monospace; font-size:0.78rem; color:var(--cyan);">@dhruvpachauri1 &rarr;</span>
         </a>
 
-        <a href="mailto:dhruvpachauri123@gmail.com?subject=Opportunity%20%2F%20Collaboration%20with%20Dhruv" class="bento-card connect-card">
+        <a href="https://instagram.com/dhruvpachauri1" target="_blank" rel="noopener noreferrer" class="bento-card connect-card">
+          <i class="fa-brands fa-instagram brand-ico"></i>
           <div>
-            <i class="fa-solid fa-envelope brand-ico" style="color:var(--blue);"></i>
-            <h3 class="service-title">Direct Email</h3>
-            <p class="service-desc">For hiring inquiries, internships, and technical project proposals.</p>
-          </div>
-          <span style="font-family:'JetBrains Mono', monospace; font-size:0.78rem; color:var(--cyan);">dhruvpachauri123@gmail.com &rarr;</span>
-        </a>
-
-        <a href="https://www.instagram.com/dhruvpachauri1" target="_blank" rel="noopener noreferrer" class="bento-card connect-card">
-          <div>
-            <i class="fa-brands fa-instagram brand-ico" style="color:var(--pink);"></i>
             <h3 class="service-title">Instagram</h3>
-            <p class="service-desc">Send a quick DM or check out creative builds and updates.</p>
+            <p class="service-desc" style="margin:0;">@dhruvpachauri1 — AI visuals &amp; creative builds.</p>
           </div>
-          <span style="font-family:'JetBrains Mono', monospace; font-size:0.78rem; color:var(--cyan);">@dhruvpachauri1 &rarr;</span>
         </a>
       </div>
     </section>
   </main>
 
   <footer>
-    <p>DHRUV PACHAURI // ARCHITECTED FOR 2032 &bull; LINKEDIN &amp; GITHUB: @DHRUVPACHAURI1</p>
+    <p>&copy; 2026–2032 Dhruv Pachauri // CoreBuilds &amp; Tech Solutions. Engineered for Tomorrow.</p>
   </footer>
-
   <script>
-    /* =========================================
-       1. AMBIENT NEURAL PARTICLE CANVAS
-    ========================================= */
-    const canvas = document.getElementById('particles');
-    const ctx = canvas.getContext('2d');
-    let particles = [];
+    /* 1. Ambient Cyber Particle Network */
+    const pCanvas = document.getElementById('particles');
+    const pCtx = pCanvas.getContext('2d');
+    let width, height, particles;
 
-    function resizeCanvas() {
-      canvas.width = window.innerWidth;
-      canvas.height = window.innerHeight;
-    }
-    window.addEventListener('resize', resizeCanvas);
-    resizeCanvas();
-
-    class Particle {
-      constructor() { this.reset(); }
-      reset() {
-        this.x = Math.random() * canvas.width;
-        this.y = Math.random() * canvas.height;
-        this.size = Math.random() * 2 + 0.6;
-        this.speedX = (Math.random() - 0.5) * 0.4;
-        this.speedY = (Math.random() - 0.5) * 0.4;
-      }
-      update() {
-        this.x += this.speedX;
-        this.y += this.speedY;
-        if (this.x > canvas.width || this.x < 0 || this.y > canvas.height || this.y < 0) this.reset();
-      }
-      draw() {
-        ctx.fillStyle = 'rgba(0, 245, 212, 0.45)';
-        ctx.beginPath();
-        ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-        ctx.fill();
-      }
+    function initParticles() {
+      width = pCanvas.width = window.innerWidth;
+      height = pCanvas.height = window.innerHeight;
+      particles = Array.from({ length: 48 }, () => ({
+        x: Math.random() * width,
+        y: Math.random() * height,
+        vx: (Math.random() - 0.5) * 0.45,
+        vy: (Math.random() - 0.5) * 0.45,
+        r: Math.random() * 1.8 + 0.6
+      }));
     }
 
-    particles = Array.from({ length: 48 }, () => new Particle());
-
-    function animateBg() {
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
+    function drawParticles() {
+      pCtx.clearRect(0, 0, width, height);
       particles.forEach((p, i) => {
-        p.update();
-        p.draw();
+        p.x += p.vx;
+        p.y += p.vy;
+        if (p.x < 0 || p.x > width) p.vx *= -1;
+        if (p.y < 0 || p.y > height) p.vy *= -1;
+
+        pCtx.beginPath();
+        pCtx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        pCtx.fillStyle = 'rgba(0, 245, 212, 0.55)';
+        pCtx.fill();
+
         for (let j = i + 1; j < particles.length; j++) {
-          const dist = Math.hypot(p.x - particles[j].x, p.y - particles[j].y);
-          if (dist < 115) {
-            ctx.strokeStyle = `rgba(0, 245, 212, ${0.12 * (1 - dist / 115)})`;
-            ctx.lineWidth = 0.7;
-            ctx.beginPath();
-            ctx.moveTo(p.x, p.y);
-            ctx.lineTo(particles[j].x, particles[j].y);
-            ctx.stroke();
+          const p2 = particles[j];
+          const dist = Math.hypot(p.x - p2.x, p.y - p2.y);
+          if (dist < 130) {
+            pCtx.beginPath();
+            pCtx.moveTo(p.x, p.y);
+            pCtx.lineTo(p2.x, p2.y);
+            pCtx.strokeStyle = `rgba(0, 245, 212, ${0.14 * (1 - dist / 130)})`;
+            pCtx.stroke();
           }
         }
       });
-      requestAnimationFrame(animateBg);
+      requestAnimationFrame(drawParticles);
     }
-    animateBg();
+    window.addEventListener('resize', initParticles);
+    initParticles();
+    drawParticles();
 
-    /* =========================================
-       2. INTERACTIVE AI CONCIERGE CHAT
-    ========================================= */
+    /* 2. Hero Terminal Typing Animation */
+    const statusPhrases = [
+      "CoreBuilds & Tech Solutions // Ready for Deployment",
+      "Architecting AI, RAG & Semantic Search Pipelines...",
+      "Building Interactive Full-Stack Web Applications...",
+      "Schedule a Google Calendar Call -> Instant Notification"
+    ];
+    let sIdx = 0, cIdx = 0, deleting = false;
+    const typedEl = document.getElementById('typed-status');
+
+    function runStatusType() {
+      const current = statusPhrases[sIdx];
+      typedEl.textContent = deleting ? current.slice(0, --cIdx) : current.slice(0, ++cIdx);
+      let delay = deleting ? 35 : 65;
+      if (!deleting && cIdx === current.length) {
+        delay = 1900;
+        deleting = true;
+      } else if (deleting && cIdx === 0) {
+        deleting = false;
+        sIdx = (sIdx + 1) % statusPhrases.length;
+        delay = 400;
+      }
+      setTimeout(runStatusType, delay);
+    }
+    runStatusType();
+
+    /* 3. Interactive AI Concierge */
     const chatFeed = document.getElementById('chatFeed');
     const chatInput = document.getElementById('chatInput');
 
-    function appendMsg(text, sender) {
+    function addMsg(text, sender) {
       const div = document.createElement('div');
-      div.className = `msg ${sender === 'user' ? 'msg-user' : 'msg-bot'}`;
+      div.className = `msg ${sender === 'bot' ? 'msg-bot' : 'msg-user'}`;
       div.innerHTML = text;
       chatFeed.appendChild(div);
       chatFeed.scrollTop = chatFeed.scrollHeight;
-    }
-
-    function getBotReply(query) {
-      const q = query.toLowerCase();
-      if (q.includes('linkedin')) {
-        return "Connect with Dhruv on LinkedIn here: <a href='https://www.linkedin.com/in/dhruv-pachauri-3788a637a' target='_blank' style='color:#00f5d4; font-weight:600;'>linkedin.com/in/dhruv-pachauri-3788a637a</a>.";
-      }
-      if (q.includes('service') || q.includes('build') || q.includes('offer')) {
-        return "Dhruv builds <strong>Custom AI/RAG Assistants</strong> (LangChain, FAISS, Gemini), <strong>Interactive Web Apps/MVPs</strong>, and <strong>Python Data/Automation Pipelines</strong>.";
-      }
-      if (q.includes('hire') || q.includes('intern') || q.includes('job') || q.includes('freelance')) {
-        return "Yes! Dhruv is actively open to <strong>Software/AI Engineering internships</strong> and <strong>collaborative builds</strong>. Connect on <a href='https://www.linkedin.com/in/dhruv-pachauri-3788a637a' target='_blank' style='color:#00f5d4;'>LinkedIn</a> or email <strong>dhruvpachauri123@gmail.com</strong>.";
-      }
-      if (q.includes('stack') || q.includes('skill') || q.includes('language')) {
-        return "Core stack: <strong>Python, C/C++, JavaScript, HTML/CSS, SQL, PostgreSQL, MongoDB</strong>, plus AI frameworks like <strong>LangChain, FAISS, Hugging Face, and Streamlit</strong>.";
-      }
-      if (q.includes('contact') || q.includes('discord') || q.includes('instagram') || q.includes('github') || q.includes('call')) {
-        return "You can connect directly via <strong>LinkedIn</strong>, <strong>GitHub (@dhruvpachauri1)</strong>, <strong>Discord (@dhruvpachauri1)</strong>, <strong>Instagram (@dhruvpachauri1)</strong>, or start a free live call right next to this chat!";
-      }
-      return "Got it! For direct discussions with Dhruv, click any of the instant links on the right (<strong>LinkedIn, GitHub, Discord, Instagram, or Email</strong>) or launch a free live call room.";
-    }
-
-    function handleChat() {
-      const val = chatInput.value.trim();
-      if (!val) return;
-      appendMsg(val, 'user');
-      chatInput.value = '';
-      setTimeout(() => appendMsg(getBotReply(val), 'bot'), 320);
     }
 
     function sendQuick(text) {
@@ -1068,103 +1090,112 @@
       handleChat();
     }
 
-    /* =========================================
-       3. FREE INSTANT CALL LAUNCHER (JITSI)
-    ========================================= */
+    function handleChat() {
+      const q = chatInput.value.trim();
+      if (!q) return;
+      addMsg(q, 'user');
+      chatInput.value = '';
+      const lower = q.toLowerCase();
+
+      setTimeout(() => {
+        if (lower.includes('schedule') || lower.includes('call') || lower.includes('meeting') || lower.includes('calendar')) {
+          addMsg("Click <strong>Schedule via Google Calendar</strong> in the right panel to book a slot—it automatically notifies Dhruv on <strong>dhruvpachauri321@gmail.com</strong> and includes the Jitsi room link. You can also ping him on Discord or LinkedIn first!", 'bot');
+        } else if (lower.includes('service') || lower.includes('corebuilds') || lower.includes('hire')) {
+          addMsg("<strong>CoreBuilds &amp; Tech Solutions</strong> builds custom AI &amp; RAG systems (LangChain, FAISS), interactive web apps, and Python/SQL workflow automations.", 'bot');
+        } else if (lower.includes('stack') || lower.includes('skill') || lower.includes('oracle') || lower.includes('cert')) {
+          addMsg("Dhruv is skilled in Python, C/C++, JavaScript, SQL, PostgreSQL, MongoDB, LangChain, and FAISS—and is an <strong>Oracle Data Platform Foundations Associate (95% score)</strong>.", 'bot');
+        } else if (lower.includes('discord') || lower.includes('linkedin') || lower.includes('contact')) {
+          addMsg("You can reach Dhruv directly on LinkedIn, Discord (<strong>dhruvpachauri1</strong>), Instagram (<strong>@dhruvpachauri1</strong>), or email <strong>dhruvpachauri321@gmail.com</strong>.", 'bot');
+        } else {
+          addMsg("Got it! Use the <strong>Schedule via Google Calendar</strong> button on the right to notify Dhruv directly, or connect via LinkedIn and Discord.", 'bot');
+        }
+      }, 320);
+    }
+
+    /* 4. Free Jitsi Live Video/Audio Call Launcher */
     function launchCall() {
-      const raw = document.getElementById('roomNameInput').value.trim() || 'DhruvPachauri-Live-2032';
-      const cleanRoom = raw.replace(/[^a-zA-Z0-9-_]/g, '');
-      window.open(`https://meet.jit.si/${cleanRoom}`, '_blank', 'noopener,noreferrer');
+      const raw = document.getElementById('roomName').value.trim() || 'CoreBuilds-DhruvPachauri';
+      const safeRoom = raw.replace(/[^a-zA-Z0-9-_]/g, '');
+      window.open(`https://meet.jit.si/${safeRoom}`, '_blank', 'noopener,noreferrer');
     }
 
-    /* =========================================
-       4. MINI-GAME 1: NEURAL REFLEX TRAINER
-    ========================================= */
-    const rCanvas = document.getElementById('neuralCanvas');
-    const rCtx = rCanvas.getContext('2d');
-    let rScore = 0, rBest = 0, rTime = 20, rActive = false, rTimer = null;
-    let target = { x: 150, y: 115, r: 22 };
-
-    function resizeReflex() {
-      rCanvas.width = rCanvas.clientWidth;
-      rCanvas.height = rCanvas.clientHeight;
-      drawTarget();
-    }
-    window.addEventListener('resize', resizeReflex);
-    setTimeout(resizeReflex, 100);
+    /* 5. Mini-Game 1: Neural Packet Interceptor */
+    const nCanvas = document.getElementById('neuralCanvas');
+    const nCtx = nCanvas.getContext('2d');
+    let nodeScore = 0, nodeTime = 20, nodeRunning = false, nodeTimer, target = null;
 
     function spawnTarget() {
-      const pad = 32;
-      target.x = pad + Math.random() * (rCanvas.width - pad * 2);
-      target.y = pad + Math.random() * (rCanvas.height - pad * 2);
-      drawTarget();
+      target = {
+        x: Math.random() * (nCanvas.width - 70) + 35,
+        y: Math.random() * (nCanvas.height - 70) + 35,
+        r: 20
+      };
     }
 
-    function drawTarget() {
-      rCtx.clearRect(0, 0, rCanvas.width, rCanvas.height);
-      if (!rActive) {
-        rCtx.fillStyle = '#8e96b8';
-        rCtx.font = '14px "JetBrains Mono", monospace';
-        rCtx.textAlign = 'center';
-        rCtx.fillText('PRESS START TO INITIALIZE TARGETS', rCanvas.width / 2, rCanvas.height / 2);
+    function drawNodeGame() {
+      nCtx.clearRect(0, 0, nCanvas.width, nCanvas.height);
+      if (!nodeRunning) {
+        nCtx.fillStyle = '#8e96b8';
+        nCtx.font = '14px "JetBrains Mono", monospace';
+        nCtx.textAlign = 'center';
+        nCtx.fillText('PRESS "START GAME" TO INTERCEPT PACKETS', nCanvas.width / 2, nCanvas.height / 2);
         return;
       }
-      rCtx.beginPath();
-      rCtx.arc(target.x, target.y, target.r + 6, 0, Math.PI * 2);
-      rCtx.fillStyle = 'rgba(0, 245, 212, 0.18)';
-      rCtx.fill();
+      if (target) {
+        nCtx.beginPath();
+        nCtx.arc(target.x, target.y, target.r + 7, 0, Math.PI * 2);
+        nCtx.strokeStyle = 'rgba(0, 245, 212, 0.35)';
+        nCtx.lineWidth = 2;
+        nCtx.stroke();
 
-      rCtx.beginPath();
-      rCtx.arc(target.x, target.y, target.r, 0, Math.PI * 2);
-      rCtx.fillStyle = '#00f5d4';
-      rCtx.fill();
-
-      rCtx.beginPath();
-      rCtx.arc(target.x, target.y, 7, 0, Math.PI * 2);
-      rCtx.fillStyle = '#030408';
-      rCtx.fill();
+        nCtx.beginPath();
+        nCtx.arc(target.x, target.y, target.r, 0, Math.PI * 2);
+        nCtx.fillStyle = '#00f5d4';
+        nCtx.fill();
+      }
+      requestAnimationFrame(drawNodeGame);
     }
 
-    rCanvas.addEventListener('mousedown', (e) => {
-      if (!rActive) return;
-      const rect = rCanvas.getBoundingClientRect();
-      const mx = e.clientX - rect.left;
-      const my = e.clientY - rect.top;
-      if (Math.hypot(mx - target.x, my - target.y) <= target.r + 8) {
-        rScore++;
-        document.getElementById('reflexScore').innerText = rScore;
-        if (rScore > rBest) {
-          rBest = rScore;
-          document.getElementById('reflexBest').innerText = rBest;
-        }
-        spawnTarget();
-      }
-    });
-
-    function startReflexGame() {
-      clearInterval(rTimer);
-      rScore = 0;
-      rTime = 20;
-      rActive = true;
-      document.getElementById('reflexScore').innerText = rScore;
-      document.getElementById('reflexTime').innerText = rTime + 's';
+    function startNodeGame() {
+      nodeScore = 0;
+      nodeTime = 20;
+      nodeRunning = true;
+      document.getElementById('nodeScore').textContent = nodeScore;
+      document.getElementById('nodeTime').textContent = nodeTime + 's';
       spawnTarget();
-      rTimer = setInterval(() => {
-        rTime--;
-        document.getElementById('reflexTime').innerText = rTime + 's';
-        if (rTime <= 0) {
-          clearInterval(rTimer);
-          rActive = false;
-          drawTarget();
+      drawNodeGame();
+      clearInterval(nodeTimer);
+      nodeTimer = setInterval(() => {
+        nodeTime--;
+        document.getElementById('nodeTime').textContent = nodeTime + 's';
+        if (nodeTime <= 0) {
+          clearInterval(nodeTimer);
+          nodeRunning = false;
+          drawNodeGame();
         }
       }, 1000);
     }
 
-    /* =========================================
-       5. MINI-GAME 2: QUANTUM MEMORY MATRIX
-    ========================================= */
+    nCanvas.addEventListener('click', (e) => {
+      if (!nodeRunning || !target) return;
+      const rect = nCanvas.getBoundingClientRect();
+      const scaleX = nCanvas.width / rect.width;
+      const scaleY = nCanvas.height / rect.height;
+      const clickX = (e.clientX - rect.left) * scaleX;
+      const clickY = (e.clientY - rect.top) * scaleY;
+      if (Math.hypot(clickX - target.x, clickY - target.y) <= target.r + 8) {
+        nodeScore++;
+        document.getElementById('nodeScore').textContent = nodeScore;
+        spawnTarget();
+      }
+    });
+    drawNodeGame();
+
+    /* 6. Mini-Game 2: Quantum Memory Matrix */
     const matrixGrid = document.getElementById('matrixGrid');
-    let sequence = [], playerSeq = [], memLevel = 1, canClick = false;
+    const matrixStatus = document.getElementById('matrixStatus');
+    const matrixLevelEl = document.getElementById('matrixLevel');
+    let sequence = [], userStep = 0, matrixLevel = 1, canClick = false;
 
     for (let i = 0; i < 16; i++) {
       const tile = document.createElement('div');
@@ -1180,56 +1211,49 @@
       setTimeout(() => tile.classList.remove(cls), duration);
     }
 
-    function startMemoryGame() {
-      sequence = [];
-      memLevel = 1;
-      document.getElementById('memLevel').innerText = memLevel;
-      nextMemoryRound();
-    }
-
-    function nextMemoryRound() {
+    function nextMatrixRound() {
       canClick = false;
-      playerSeq = [];
-      document.getElementById('memStatus').innerText = 'WATCH SEQUENCE...';
-      document.getElementById('memStatus').style.color = '#00f5d4';
+      userStep = 0;
+      matrixStatus.textContent = 'WATCH PATTERN...';
       sequence.push(Math.floor(Math.random() * 16));
-
-      sequence.forEach((idx, step) => {
+      sequence.forEach((tileIdx, i) => {
         setTimeout(() => {
-          flashTile(idx);
-          if (step === sequence.length - 1) {
+          flashTile(tileIdx);
+          if (i === sequence.length - 1) {
             setTimeout(() => {
               canClick = true;
-              document.getElementById('memStatus').innerText = 'YOUR TURN';
-              document.getElementById('memStatus').style.color = '#f3f6fc';
+              matrixStatus.textContent = 'YOUR TURN';
             }, 420);
           }
-        }, (step + 1) * 580);
+        }, (i + 1) * 580);
       });
+    }
+
+    function startMatrixGame() {
+      sequence = [];
+      matrixLevel = 1;
+      matrixLevelEl.textContent = matrixLevel;
+      nextMatrixRound();
     }
 
     function handleTileClick(idx, tile) {
       if (!canClick) return;
-      flashTile(idx, 'active', 220);
-      playerSeq.push(idx);
-      const currentStep = playerSeq.length - 1;
-
-      if (playerSeq[currentStep] !== sequence[currentStep]) {
+      if (idx === sequence[userStep]) {
+        flashTile(idx, 'active', 220);
+        userStep++;
+        if (userStep === sequence.length) {
+          matrixLevel++;
+          matrixLevelEl.textContent = matrixLevel;
+          matrixStatus.textContent = 'SYNCED!';
+          setTimeout(nextMatrixRound, 700);
+        }
+      } else {
+        flashTile(idx, 'wrong', 450);
+        matrixStatus.textContent = 'FAILED - PRESS START';
         canClick = false;
-        flashTile(idx, 'wrong', 500);
-        document.getElementById('memStatus').innerText = 'SYSTEM DESYNC! TRY AGAIN';
-        document.getElementById('memStatus').style.color = '#f15bb5';
-        return;
-      }
-
-      if (playerSeq.length === sequence.length) {
-        canClick = false;
-        memLevel++;
-        document.getElementById('memLevel').innerText = memLevel;
-        document.getElementById('memStatus').innerText = 'SYNCED! NEXT LEVEL...';
-        setTimeout(nextMemoryRound, 800);
       }
     }
   </script>
 </body>
 </html>
+         
